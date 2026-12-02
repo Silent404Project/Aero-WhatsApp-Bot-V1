@@ -1,7 +1,7 @@
 export default {
   botname: 'Silent404 Bot',
   owner: [
-    '628xxxxxxxxxx' // Ganti dengan nomor owner tanpa +, spasi, atau tanda -
+    '6283825577304' // Ganti dengan nomor owner tanpa +, spasi, atau tanda -
   ],
   prefix: '.',
   sessionDir: './session',
